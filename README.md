@@ -1,0 +1,2 @@
+# Sathyadiks
+AI project
